@@ -17,3 +17,24 @@ print(c)
 #actually as per the requirment
 it_companies.update(['cognizant','zoho','NTTData'])
 print(it_companies)
+#Remove one of the companies from the set it_companies
+it_companies.pop()#to remove a specific company by name, use .remove('IBM') or .discard('IBM') instead.
+print(it_companies)
+#Join A and B
+A = {19, 22, 24, 20, 25, 26}
+B = {19, 22, 20, 25, 26, 24, 28, 27}
+c=A.union(B)
+print(c)
+#Find A intersection B
+c=A.intersection(B)
+print(c)
+#Is A subset of B
+c=A.issubset(B)
+print(c)
+d=A.issuperset(B)
+print(d)
+#What is the symmetric difference between A and B
+f=A.symmetric_difference(B)
+print(f)
+#Delete the sets completely
+del A,B
