@@ -112,6 +112,12 @@ if('skills' in person):
 
 ''' * If a person skills has only JavaScript and React, print('He is a front end developer'), if the person skills has Node, Python, MongoDB, print('He is a backend developer'), 
 if the person skills has React, Node and MongoDB, Print('He is a fullstack developer'), else print('unknown title') - for more accurate results more conditions can be nested!'''
-if()
+if(person.get('is_married') and person.get('country')):
+     print(f"{person['first_name']} lives in {person['country']}.He is married")
+else:
+     print("not marrried")
+#Using person.get('is_married') safely checks both that the key exists and that its value is True in a single step—and prints Asabeneh Yetayeh lives in Finland.
+ # He is married.
+
 
 
