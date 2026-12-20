@@ -73,3 +73,41 @@ def print_each_list(list):
     for i in list:
         print(i)
 print_each_list([7,8,6,'Ragu',2001])
+'''Declare a function named reverse_list.
+It takes an array as a parameter and it returns the reverse of the array (use loops).'''
+def reverse_list(arr=[7,99,5,3,24,6,1,6]):
+    reverse_list = []
+    for i in range(len(arr)-1,-1,-1):
+        reverse_list.append(arr[i])
+    return reverse_list
+print(reverse_list())
+'''Declare a function named capitalize_list_items.
+It takes a list as a parameter and it returns a capitalized list of items
+'''
+def capitalize_list_items(list=['Ragu','natha','Learning','python','To','Become','AI','enginer']):
+    capitalize = []
+    for i in list:
+        capitalize.append(list)
+        return capitalize
+print(capitalize_list_items())
+'''Declare a function named add_item. It takes a list and an item parameters. 
+It returns a list with the item added at the end.'''
+len=list(map(int,input("Enter the number to get the list:").split()))
+def add_item(len,item):
+    a=len.copy()
+    a.append(item)
+    return a
+print(add_item(len,5))
+'''Declare a function named remove_item. 
+It takes a list and an item parameters. It returns a list with the item removed from it.
+'''
+sen=list(map(int,input("Enter the number which should be refelected as input: ").split()))
+def remove_item(sen,item):
+    a=sen.copy()
+    a.remove(item)
+    return a
+print(remove_item(sen,9))
+'''Declare a function named sum_of_numbers. 
+It takes a number parameter and it adds all the numbers in that range.'''
+
+
